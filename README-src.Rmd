@@ -35,11 +35,11 @@ Active](https://www.repostatus.org/badges/latest/active.svg)](https://www.repost
 <!-- badges: end -->
 
 
-Automatic mutation testing of R packages. Mutation in the sense of mutating
-inputs (parameters) to function calls. `autotest` primarily works by scraping
-documented examples for all functions, and mutating the parameters input to
-those functions.
-
+Automatic property-based mutation testing of R packages. The [`typetracer`
+package](https://mpadge.tngl.sh/typetracer/) is used to identify inputs to all
+functions. `autotest` then maps functional responses to systematic type-based mutation of all inputs.
+Observed responses are also compared with text
+descriptions of all input parameters, and of output properties.
 
 ## Installation
 
